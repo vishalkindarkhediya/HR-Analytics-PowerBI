@@ -53,6 +53,3 @@ The dashboard analyzes:
 - Business Intelligence
 - HR Analytics
 
-## 📷 Dashboard Preview
-
-![HR Analytics Dashboard](Dashboard/HR_Analytics_Dashboard.png)
